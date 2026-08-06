@@ -67,7 +67,7 @@ def calistir():
     st.markdown("""
     <div class="custom-card">
         <h2 style="margin-top:0; color:#FF007F;">🏦 Kredi Risk ve Otonom Karar Motoru</h2>
-        <p style="color:#A0AEC0;">Scikit-Learn Random Forest algoritması ile kredi başvurularının risk skorunu değerlendirin ve otonom finansal aksiyon planları alın.</p>
+        <p style="color:#A0AEC0;">Kredi başvurularının risk skorunu değerlendirin ve otonom finansal aksiyon planları alın.</p>
     </div>
     """, unsafe_allow_html=True)
 
