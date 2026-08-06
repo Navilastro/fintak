@@ -136,7 +136,7 @@ secim = st.sidebar.radio(
     "Çalıştırılacak Modülü Seçin:",
     [
         "📈 1. Piyasa & LLM Haber Analizi",
-        "🏦 2. Kredi Risk",
+        "🏦 2. Kredi Risk ve Otonom Aksiyon",
         "💱 3. Canlı Döviz ve Kur Analizi"
     ]
 )
