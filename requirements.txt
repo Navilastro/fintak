@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+yfinance
+google-generativeai
+google-genai
+reportlab
+python-dotenv
+feedparser
+beautifulsoup4
+requests

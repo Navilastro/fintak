@@ -1,0 +1,13 @@
+# Ortam ve IDE Dosyaları
+.venv/
+.vscode/
+.idea/
+.agents/
+
+# Python Cache Dosyaları
+__pycache__/
+*.pyc
+
+# Gizli Bilgiler ve API Anahtarları
+.env
+.streamlit/secrets.toml
